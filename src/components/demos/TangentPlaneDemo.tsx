@@ -94,7 +94,7 @@ export default function TangentPlaneDemo({ height }: { height?: string }) {
               <div className="space-y-2">
                 <KdeReadout
                   label="切点坐标 (x, y, z)"
-                  value={`(${x.toFixed(2)},\\, ${y.toFixed(2)},\\, ${z.toFixed(3)})`}
+                  value={`(${x.toFixed(2)}, ${y.toFixed(2)}, ${z.toFixed(3)})`}
                   variant="accent"
                   dense
                 />
@@ -104,7 +104,7 @@ export default function TangentPlaneDemo({ height }: { height?: string }) {
                 </div>
                 <KdeReadout
                   label="切平面外法向 n = (-fx, -fy, 1)"
-                  value={`(${(-fx).toFixed(2)},\\, ${(-fy).toFixed(2)},\\, 1.00)`}
+                  value={`(${(-fx).toFixed(2)}, ${(-fy).toFixed(2)}, 1.00)`}
                   variant="success"
                   dense
                 />

@@ -124,7 +124,7 @@ export default function ParametricSurfaceDemo({ height }: { height?: string }) {
                 />
                 <KdeReadout
                   label={`曲面点 r(${u.toFixed(2)}, ${v.toFixed(2)})`}
-                  value={`(${x.toFixed(3)},\\, ${y.toFixed(3)},\\, ${z.toFixed(3)})`}
+                  value={`(${x.toFixed(3)}, ${y.toFixed(3)}, ${z.toFixed(3)})`}
                   variant="accent"
                   dense
                 />

@@ -92,7 +92,7 @@ export default function ParametricCurve3DDemo({ height }: { height?: string }) {
                 />
                 <KdeReadout
                   label={`位置坐标 r(${t.toFixed(2)})`}
-                  value={`(${x.toFixed(3)},\\, ${y.toFixed(3)},\\, ${z.toFixed(3)})`}
+                  value={`(${x.toFixed(3)}, ${y.toFixed(3)}, ${z.toFixed(3)})`}
                   variant="accent"
                   dense
                 />

@@ -156,7 +156,7 @@ export default function ParametricCurveDemo({ height }: { height?: string }) {
                 />
                 <KdeReadout
                   label={`当前位置 r(${t.toFixed(2)})`}
-                  value={`(${x.toFixed(3)},\\, ${y.toFixed(3)})`}
+                  value={`(${x.toFixed(3)}, ${y.toFixed(3)})`}
                   variant="accent"
                   dense
                 />
@@ -167,7 +167,7 @@ export default function ParametricCurveDemo({ height }: { height?: string }) {
                 />
                 <KdeReadout
                   label={`瞬时切向 r'(${t.toFixed(2)})`}
-                  value={`(${tx.toFixed(3)},\\, ${ty.toFixed(3)})`}
+                  value={`(${tx.toFixed(3)}, ${ty.toFixed(3)})`}
                   variant="success"
                   dense
                 />
